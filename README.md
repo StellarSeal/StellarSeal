@@ -52,9 +52,15 @@ I spend most of my time in **IntelliJ IDEA** for Java and **VS Code** for script
 - **Server operations** · Docker for running services, Pterodactyl for server management and WinSCP for file transfers.
 - **Diagnostics** · [OSHI](https://github.com/oshi/oshi) for system metrics and [Ophanim](https://github.com/StellarSeal/Ophanim) for profiling Minecraft servers and proxies.
 
-## GitHub activity
+<h2 align="center">GitHub &amp; LeetCode</h2>
+
+<img src="./assets/github.svg" width="100%" alt="Public GitHub statistics and top languages by code size" />
+
+<sub>Stars and language shares come from my public, non-fork repositories. Commits count public default-branch commits indexed by GitHub. PRs and issues count those I opened.</sub>
 
 <a href="https://github.com/StellarSeal?tab=overview"><img src="./assets/activity.svg" width="100%" alt="GitHub contributions over the past 52 weeks, with active days and the busiest week highlighted in gold" /></a>
+
+<a href="https://leetcode.com/u/emnoigi1452/"><img src="./assets/leetcode.svg" width="100%" alt="LeetCode problems solved by difficulty and a daily submission heatmap for the past year" /></a>
 
 <h2 align="center">Connect</h2>
 

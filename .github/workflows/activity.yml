@@ -12,16 +12,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Render weekly contributions
-        run: node scripts/activity.mjs
+      - name: Render GitHub stats and weekly contributions
+        run: |
+          node scripts/activity.mjs
+          node scripts/board.mjs github
         env:
           GH_TOKEN: ${{ github.token }}
-      - name: Publish updated chart
+      - name: Refresh LeetCode heatmap
+        run: node scripts/board.mjs leetcode || echo "::warning::Keeping the last successful LeetCode heatmap."
+      - name: Publish updated charts
         run: |
-          git add assets/activity.svg
+          git add assets/activity.svg assets/github.svg assets/leetcode.svg
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m "Refresh GitHub activity chart"
+            git commit -m "Refresh GitHub and LeetCode stats"
             git push
           fi

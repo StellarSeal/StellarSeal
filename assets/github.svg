@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="284" viewBox="0 0 840 284" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+  <title id="title">StellarSeal on GitHub</title>
+  <desc id="desc">Stars earned 11, Commits 1467, Pull requests 2, Issues opened 0, Repos contributed to 15</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".4">
+      <stop stop-color="#271e4a"/><stop offset=".55" stop-color="#172953"/><stop offset="1" stop-color="#103c55"/>
+    </linearGradient>
+  </defs>
+  <rect width="840" height="284" rx="18" fill="url(#sky)"/>
+  <text x="32" y="44" font-size="26" fill="#76eadb" text-anchor="start" font-weight="700">Public GitHub stats</text>
+  <text x="433" y="44" font-size="26" fill="#beabff" text-anchor="start" font-weight="700">Top languages</text>
+  <path d="M398 27V254" stroke="#ffffff" stroke-opacity=".19"/>
+  <text x="32" y="91" font-size="21" fill="#eff6ff" text-anchor="start" font-weight="400">Stars earned</text>
+  <text x="361" y="91" font-size="25" fill="#ffda83" text-anchor="end" font-weight="700">11</text>
+  <text x="32" y="131" font-size="21" fill="#eff6ff" text-anchor="start" font-weight="400">Commits</text>
+  <text x="361" y="131" font-size="25" fill="#76eadb" text-anchor="end" font-weight="700">1,467</text>
+  <text x="32" y="171" font-size="21" fill="#eff6ff" text-anchor="start" font-weight="400">Pull requests</text>
+  <text x="361" y="171" font-size="25" fill="#76eadb" text-anchor="end" font-weight="700">2</text>
+  <text x="32" y="211" font-size="21" fill="#eff6ff" text-anchor="start" font-weight="400">Issues opened</text>
+  <text x="361" y="211" font-size="25" fill="#76eadb" text-anchor="end" font-weight="700">0</text>
+  <text x="32" y="251" font-size="21" fill="#eff6ff" text-anchor="start" font-weight="400">Repos contributed to</text>
+  <text x="361" y="251" font-size="25" fill="#76eadb" text-anchor="end" font-weight="700">15</text>
+  <rect x="433.0" y="65" width="129.2" height="13" fill="#76eadb"/>
+  <circle cx="440" cy="105" r="6" fill="#76eadb"/>
+  <text x="457" y="112" font-size="21" fill="#eff6ff" text-anchor="start" font-weight="400">Java</text>
+  <text x="807" y="112" font-size="20" fill="#e0eafa" text-anchor="end" font-weight="400">34.6%</text>
+  <rect x="562.2" y="65" width="81.5" height="13" fill="#beabff"/>
+  <circle cx="440" cy="134" r="6" fill="#beabff"/>
+  <text x="457" y="141" font-size="21" fill="#eff6ff" text-anchor="start" font-weight="400">TypeScript</text>
+  <text x="807" y="141" font-size="20" fill="#e0eafa" text-anchor="end" font-weight="400">21.8%</text>
+  <rect x="643.7" y="65" width="65.7" height="13" fill="#ffda83"/>
+  <circle cx="440" cy="163" r="6" fill="#ffda83"/>
+  <text x="457" y="170" font-size="21" fill="#eff6ff" text-anchor="start" font-weight="400">JavaScript</text>
+  <text x="807" y="170" font-size="20" fill="#e0eafa" text-anchor="end" font-weight="400">17.6%</text>
+  <rect x="709.4" y="65" width="43.8" height="13" fill="#93c8ff"/>
+  <circle cx="440" cy="192" r="6" fill="#93c8ff"/>
+  <text x="457" y="199" font-size="21" fill="#eff6ff" text-anchor="start" font-weight="400">Python</text>
+  <text x="807" y="199" font-size="20" fill="#e0eafa" text-anchor="end" font-weight="400">11.7%</text>
+  <rect x="753.2" y="65" width="28.3" height="13" fill="#ffaeba"/>
+  <circle cx="440" cy="221" r="6" fill="#ffaeba"/>
+  <text x="457" y="228" font-size="21" fill="#eff6ff" text-anchor="start" font-weight="400">HTML</text>
+  <text x="807" y="228" font-size="20" fill="#e0eafa" text-anchor="end" font-weight="400">7.6%</text>
+  <rect x="781.5" y="65" width="25.5" height="13" fill="#8597b9"/>
+  <circle cx="440" cy="250" r="6" fill="#8597b9"/>
+  <text x="457" y="257" font-size="21" fill="#eff6ff" text-anchor="start" font-weight="400">Other</text>
+  <text x="807" y="257" font-size="20" fill="#e0eafa" text-anchor="end" font-weight="400">6.8%</text>
+</svg>
