@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="484" viewBox="0 0 392 484" role="img" aria-labelledby="title desc">
+  <title id="title">StellarSeal</title>
+  <desc id="desc">A round spotted seal sleeps on an ice floe under the northern lights.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #floe { animation: drift 5s ease-in-out infinite; transform-origin: 180px 370px }
+      #seal { animation: breathe 4.8s ease-in-out infinite; transform-origin: 180px 360px }
+      .spark { animation: twinkle 4s ease-in-out infinite }
+      .late { animation-delay: -2s }
+      #reflection { animation: ripple 5s ease-in-out infinite }
+      #shooting { animation: shoot 8s ease-out infinite }
+    }
+    @keyframes drift { 50% { transform: translateY(-5px) } }
+    @keyframes breathe {
+      0%, 90%, 100% { transform: scale(1) }
+      39% { transform: scale(1.006, 1.026) }
+    }
+    @keyframes twinkle { 50% { opacity: .25 } }
+    @keyframes ripple { 50% { transform: translateX(12px); opacity: .48 } }
+    @keyframes shoot {
+      0%,55% { opacity: 0; transform: translate(65px,-35px) }
+      60% { opacity: 1 }
+      69%,100% { opacity: 0; transform: translate(-110px,60px) }
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="364" height="478" rx="26"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#20183f"/><stop offset=".34" stop-color="#473b83"/><stop offset=".58" stop-color="#2a4c91"/>
+      <stop offset=".87" stop-color="#47bacb"/><stop offset="1" stop-color="#b8f1eb"/>
+    </linearGradient>
+    <linearGradient id="curtain" x2=".14" y2="1">
+      <stop stop-color="#a478fc" stop-opacity="0"/><stop offset=".42" stop-color="#bd8afb" stop-opacity=".22"/>
+      <stop offset=".7" stop-color="#35ece4" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#80ffd5" stop-opacity=".92"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#42b8cb"/><stop offset=".5" stop-color="#2461a2"/><stop offset="1" stop-color="#142651"/>
+    </linearGradient>
+    <radialGradient id="moonlight">
+      <stop stop-color="#ffcf6c" stop-opacity=".64"/><stop offset=".52" stop-color="#ffbb57" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#ffd886" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fur" cx=".43" cy=".3" r=".7">
+      <stop stop-color="#f7f9ff"/><stop offset=".56" stop-color="#c9dbea"/><stop offset=".88" stop-color="#9dbbd9"/><stop offset="1" stop-color="#7393bc"/>
+    </radialGradient>
+    <radialGradient id="belly" cx=".46" cy=".48" r=".52">
+      <stop stop-color="#fffdf5"/><stop offset=".72" stop-color="#f0f7fc"/><stop offset="1" stop-color="#d3e4f5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paw" x2=".3" y2="1">
+      <stop stop-color="#b1c9e3"/><stop offset="1" stop-color="#7494bd"/>
+    </linearGradient>
+    <linearGradient id="trail"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <path id="star" fill="#fff4b5" d="M0-12Q1-1 9 0Q1 1 0 12Q-1 1-9 0Q-1-1 0-12"/>
+    <g id="spots" fill="#6885ac">
+      <ellipse rx="6" ry="9" transform="rotate(33)"/>
+      <ellipse cx="15" cy="10" rx="4" ry="6"/>
+      <ellipse cx="-12" cy="14" rx="3" ry="5"/>
+      <circle cx="3" cy="23" r="5"/>
+      <circle cx="-10" cy="-7" r="3"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <!-- Arctic sky -->
+    <rect width="364" height="318" fill="url(#sky)"/>
+    <path fill="url(#curtain)" d="M-50 40Q147-82 385 16L382 69C272 156 117 53-15 228Z"/>
+    <path fill="url(#curtain)" opacity=".76" d="M-25 37Q29 165 191 89T416 8V-40H-25Z"/>
+    <path fill="url(#curtain)" d="M122 173Q236 211 385 89L389 29Q293 117 156 110Z"/>
+    <circle cx="76" cy="84" r="104" fill="url(#moonlight)"/>
+    <path fill="#ffda83" d="M86 45A39 39 0 1 0 114 100A34 34 0 0 1 86 45"/>
+    <path fill="#fff4cb" d="M86 45A39 39 0 0 0 66 120A44 44 0 0 1 86 45"/>
+    <g fill="#dcfaff">
+      <circle cx="24" cy="42" r="1.6"/><circle cx="123" cy="26" r="2"/><circle cx="137" cy="82" r="1.6"/>
+      <circle cx="164" cy="53" r="1"/><circle cx="191" cy="17" r="1.5"/><circle cx="213" cy="106" r="2"/>
+      <circle cx="302" cy="24" r="2"/><circle cx="330" cy="77" r="1.2"/><circle cx="284" cy="120" r="1.6"/>
+      <circle cx="338" cy="163" r="2.5"/><circle cx="55" cy="157" r="2"/><circle cx="99" cy="173" r="1.2"/>
+    </g>
+    <g class="spark">
+      <use href="#star" transform="translate(103 78) scale(.7)"/>
+      <use href="#star" transform="translate(254 48)"/>
+      <use href="#star" transform="translate(29 138) scale(.7)"/>
+      <use href="#star" transform="translate(310 182) scale(.8)"/>
+    </g>
+    <g class="spark late">
+      <use href="#star" transform="translate(161 125) scale(.68)"/>
+      <use href="#star" transform="translate(278 159) scale(1.3)"/>
+      <use href="#star" transform="translate(53 241) scale(.8)"/>
+    </g>
+    <path id="shooting" fill="url(#trail)" opacity="0" d="M228 65L320 13L230 69Q222 71 228 65"/>
+    <!-- Snow, open water and reflections -->
+    <path fill="#4074ad" d="M0 234L31 207L71 232L113 175L191 243L287 237L344 186L364 201V317H0Z"/>
+    <path fill="#cef6fc" d="M0 234L31 207L71 232L33 218L41 232L24 220ZM65 241L113 175L135 211L116 193L92 230L98 207ZM287 237L344 186L364 201L345 196L335 216L332 208Z"/>
+    <path fill="#203e78" d="M0 259L52 281L131 246L256 277L364 236V317H0Z"/>
+    <path fill="#182d5e" d="M0 291L58 299L143 278L278 293L364 263V315H0Z"/>
+    <path fill="url(#water)" d="M0 310H364V478H0Z"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#8af1f6" stroke-width="3" d="M0 313h128m145 0h91M18 327h24m240 6h57m9 0h12M2 356h34m290 2h41"/>
+      <path stroke="#72cced" stroke-width="2" d="M23 407h46m196 10h84M-5 436h72m-42 24h107m163-22h38"/>
+      <path id="reflection" stroke="#49aeda" stroke-width="5" d="M88 412h165m-126 12h71m15 0h15m-75 12h126m-178 10h81m3 16h38"/>
+    </g>
+    <ellipse cx="184" cy="391" rx="161" ry="16" fill="#132659" opacity=".72"/>
+    <g id="floe">
+      <path fill="#67b5e6" d="M15 363L19 344L61 338L290 339L348 364L324 387L211 405L59 391Z"/>
+      <path fill="#9cf8fb" d="M15 363L129 378L143 398L59 391ZM211 405L237 377L348 364L324 387Z"/>
+      <path fill="#c6f6ff" d="M15 363L19 344L61 338L267 333L348 364L234 386L108 379Z"/>
+      <path fill="white" d="M15 363L19 344L61 338L267 333L348 364L237 378L113 375Z"/>
+      <ellipse cx="177" cy="358" rx="144" ry="9" fill="#91b9dd"/>
+      <!-- Rear flippers tucked behind the left side of the body. -->
+      <g stroke="#193461" stroke-width="3.5" stroke-linecap="round">
+        <path fill="url(#paw)" d="M88 355C60 359 21 357 23 346Q24 339 44 339C22 324 43 319 66 331Z"/>
+        <path fill="none" stroke="#597ba6" stroke-width="2.5" d="M44 339L58 344M32 347L45 349M42 330L51 334"/>
+      </g>
+      <!-- A single rounded profile, from the arched back to the tucked chin. -->
+      <g id="seal">
+        <path fill="url(#fur)" stroke="#193461" stroke-width="4" d="M44 303C44 218 100 167 178 167C246 167 302 207 313 256Q329 265 320 283C323 342 302 360 255 360H106C59 360 44 347 44 303Z"/>
+        <ellipse cx="222" cy="286" rx="101" ry="75" fill="url(#belly)"/>
+        <path fill="#f5ffff" opacity=".8" d="M65 235Q104 163 193 172Q111 173 65 235"/>
+        <g transform="translate(0 12)">
+          <g opacity=".55">
+            <use href="#spots" transform="translate(84 235)"/>
+            <use href="#spots" transform="translate(74 285) rotate(-12) scale(.9)"/>
+            <use href="#spots" transform="translate(112 202) scale(.7)"/>
+            <use href="#spots" transform="translate(146 185) rotate(-60) scale(.7)"/>
+            <use href="#spots" transform="translate(199 183) rotate(60) scale(.8)"/>
+            <use href="#spots" transform="translate(240 196) scale(-.7 .7)"/>
+            <use href="#spots" transform="translate(133 250) rotate(30) scale(1.12)"/>
+            <use href="#spots" transform="translate(170 222) rotate(10) scale(.8)"/>
+            <use href="#spots" transform="translate(109 298) scale(.8)"/>
+            <use href="#spots" transform="translate(175 274) rotate(23) scale(.8)"/>
+          </g>
+          <g fill="#9fb7d0" opacity=".64">
+            <circle cx="109" cy="235" r="4"/><circle cx="146" cy="291" r="4"/>
+            <circle cx="139" cy="305" r="3"/><circle cx="156" cy="315" r="4"/>
+            <circle cx="200" cy="247" r="3"/><circle cx="216" cy="296" r="4"/>
+            <circle cx="202" cy="285" r="3"/><circle cx="209" cy="212" r="4"/>
+          </g>
+          <!-- The far eyelid and cheek are foreshortened. -->
+          <path fill="#fffdf5" d="M242 256C252 234 294 229 311 245Q328 253 317 271Q306 289 277 285Q238 281 242 256"/>
+          <path fill="#aac3df" d="M241 272Q274 299 313 277Q275 310 241 272"/>
+          <ellipse cx="225" cy="254" rx="16" ry="7" fill="#ffb5b7"/>
+          <path fill="none" stroke="#1b2c4a" stroke-width="5" stroke-linecap="round" d="M222 230Q235 242 250 233M289 233Q297 241 304 233"/>
+          <path fill="#1b2c4a" d="M277 245Q286 239 296 245Q300 249 289 256Q275 251 277 245"/>
+          <ellipse cx="285" cy="245" rx="4" ry="1.5" fill="#647da3"/>
+          <g stroke-linecap="round" fill="none">
+            <path stroke="#1b2c4a" stroke-width="3" d="M289 255V260Q280 271 266 261M289 260Q298 270 305 261"/>
+            <path stroke="#476488" stroke-width="1.8" d="M259 256Q232 254 207 261M260 261Q235 264 213 276M264 266Q243 273 231 287M308 255Q326 254 343 261M308 260Q327 262 340 274M305 265Q323 271 332 283"/>
+          </g>
+        </g>
+      </g>
+      <!-- Resting foreflipper -->
+      <g fill="url(#paw)" stroke="#193461" stroke-width="3.5" stroke-linecap="round">
+        <path d="M148 323C144 351 165 363 199 363H222C239 363 237 353 221 348Q198 342 183 328"/>
+        <path fill="none" stroke="#49678f" stroke-width="2.5" d="M188 350L206 357M200 348L219 355"/>
+      </g>
+    </g>
+    <use href="#star" class="spark" transform="translate(61 386) scale(.8)"/>
+    <use href="#star" class="spark late" transform="translate(298 408) scale(.6)"/>
+  </g>
+</svg>

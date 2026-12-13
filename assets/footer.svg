@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="90" viewBox="0 0 854 90">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .wave { animation: tide 20s ease-in-out infinite }
+      .front { animation-delay: -10s }
+      .stars { animation: glimmer 4s ease-in-out infinite }
+      .late { animation-delay: -2s }
+    }
+    @keyframes tide { 50% { transform: translate(-300px, 6px) } }
+    @keyframes glimmer { 50% { opacity: .28 } }
+  </style>
+  <defs>
+    <linearGradient id="aurora">
+      <stop stop-color="#8673d9"/><stop offset=".22" stop-color="#b597eb"/>
+      <stop offset=".35" stop-color="#ffda83"/><stop offset=".5" stop-color="#52e5d5"/>
+      <stop offset=".78" stop-color="#4287d9"/><stop offset="1" stop-color="#9574d6"/>
+    </linearGradient>
+    <linearGradient id="ocean">
+      <stop stop-color="#20183f"/><stop offset=".25" stop-color="#473b83"/><stop offset=".46" stop-color="#224486"/>
+      <stop offset=".72" stop-color="#167e99"/><stop offset="1" stop-color="#332958"/>
+    </linearGradient>
+    <path id="star" d="M0-11Q1-1 9 0Q1 1 0 11Q-1 1-9 0Q-1-1 0-11"/>
+  </defs>
+  <path class="wave" fill="url(#aurora)" opacity=".8" d="M0 39Q147 -8 300 28T609 38T909 25T1160 33V90H0Z"/>
+  <path class="wave front" fill="url(#ocean)" d="M0 33Q185 85 363 41T710 50T1020 46Q1100 16 1160 39V90H0Z"/>
+  <g class="stars" fill="#ffda83">
+    <use href="#star" transform="translate(85 55) scale(.85)"/>
+    <use href="#star" transform="translate(338 70) scale(.55)"/>
+    <use href="#star" transform="translate(676 44)"/>
+  </g>
+  <g class="stars late" fill="#c6ffff">
+    <use href="#star" transform="translate(220 40) scale(.6)"/>
+    <use href="#star" transform="translate(496 62) scale(.9)"/>
+    <use href="#star" transform="translate(786 64) scale(.65)"/>
+    <circle cx="103" cy="45" r="1.7"/><circle cx="291" cy="55" r="2"/>
+    <circle cx="515" cy="71" r="1.5"/><circle cx="656" cy="58" r="2"/>
+  </g>
+</svg>

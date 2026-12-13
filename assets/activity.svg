@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 228" width="840" height="228" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#e0eafa">
+  <title id="title">Weekly GitHub activity for StellarSeal, 15 Dec 2025 to 13 Dec 2026</title>
+  <desc id="desc">Contributions 1307, Active days 187, Busiest week 269. Each bar represents seven days.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".4">
+      <stop stop-color="#271e4a"/><stop offset=".55" stop-color="#172953"/><stop offset="1" stop-color="#103c55"/>
+    </linearGradient>
+    <linearGradient id="aurora" x2="0" y2="1">
+      <stop stop-color="#80f2dc"/><stop offset="1" stop-color="#8e91ed"/>
+    </linearGradient>
+  </defs>
+  <rect width="840" height="228" rx="18" fill="url(#sky)"/>
+  <path stroke="#ffffff" stroke-opacity=".2" d="M280 24v56M560 24v56M32 183h776"/>
+  <g transform="translate(140 0)" text-anchor="middle">
+    <text y="51" font-size="40" font-weight="700" fill="#80f2dc">1,307</text>
+    <text y="79">Contributions</text>
+  </g>
+  <g transform="translate(420 0)" text-anchor="middle">
+    <text y="51" font-size="40" font-weight="700" fill="#c9baff">187</text>
+    <text y="79">Active days</text>
+  </g>
+  <g transform="translate(700 0)" text-anchor="middle">
+    <text y="51" font-size="40" font-weight="700" fill="#ffda83">269</text>
+    <text y="79">Busiest week</text>
+  </g>
+  <rect x="32" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="47" y="172" width="11" height="8" rx="3" fill="url(#aurora)"/>
+  <rect x="62" y="174" width="11" height="6" rx="3" fill="url(#aurora)"/>
+  <rect x="77" y="175" width="11" height="5" rx="3" fill="url(#aurora)"/>
+  <rect x="92" y="174" width="11" height="6" rx="3" fill="url(#aurora)"/>
+  <rect x="107" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="122" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="137" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="152" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="167" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="182" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="197" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="212" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="227" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="242" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="257" y="173" width="11" height="7" rx="3" fill="url(#aurora)"/>
+  <rect x="272" y="173" width="11" height="7" rx="3" fill="url(#aurora)"/>
+  <rect x="287" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="302" y="177" width="11" height="3" rx="3" fill="#455782"/>
+  <rect x="317" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="332" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="347" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="362" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="377" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="392" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="407" y="176" width="11" height="4" rx="3" fill="url(#aurora)"/>
+  <rect x="422" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="437" y="172" width="11" height="8" rx="3" fill="url(#aurora)"/>
+  <rect x="452" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="467" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="482" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="497" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="512" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="527" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="542" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="557" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="572" y="177" width="11" height="3" rx="3" fill="#455782"/>
+  <rect x="587" y="177" width="11" height="3" rx="3" fill="#455782"/>
+  <rect x="602" y="165" width="11" height="15" rx="3" fill="url(#aurora)"/>
+  <rect x="617" y="176" width="11" height="4" rx="3" fill="url(#aurora)"/>
+  <rect x="632" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="647" y="165" width="11" height="15" rx="3" fill="url(#aurora)"/>
+  <rect x="662" y="177" width="11" height="3" rx="3" fill="url(#aurora)"/>
+  <rect x="677" y="158" width="11" height="22" rx="3" fill="url(#aurora)"/>
+  <rect x="692" y="141" width="11" height="39" rx="3" fill="url(#aurora)"/>
+  <rect x="707" y="170" width="11" height="10" rx="3" fill="url(#aurora)"/>
+  <rect x="722" y="172" width="11" height="8" rx="3" fill="url(#aurora)"/>
+  <rect x="737" y="175" width="11" height="5" rx="3" fill="url(#aurora)"/>
+  <rect x="752" y="172" width="11" height="8" rx="3" fill="url(#aurora)"/>
+  <rect x="767" y="136" width="11" height="44" rx="3" fill="url(#aurora)"/>
+  <rect x="782" y="147" width="11" height="33" rx="3" fill="url(#aurora)"/>
+  <rect x="797" y="102" width="11" height="78" rx="3" fill="#ffda83"/>
+  <g fill="#bfd4ee" font-size="18">
+    <text x="32" y="211">15 Dec 2025</text>
+    <text x="420" y="211" text-anchor="middle">Weekly contributions</text>
+    <text x="808" y="211" text-anchor="end">13 Dec 2026</text>
+  </g>
+</svg>
