@@ -14,7 +14,6 @@
   <text x="680" y="94" fill="#9198a1" text-anchor="end">Medium</text>
   <text x="792" y="72" fill="#e5384f" font-size="26" text-anchor="end" font-weight="600">4</text>
   <text x="792" y="94" fill="#9198a1" text-anchor="end">Hard</text>
-  <rect x="0.0" y="224.9" width="13" height="13" fill="#21262d"/>
   <rect x="0.0" y="239.9" width="13" height="13" fill="#21262d"/>
   <rect x="15.0" y="150.0" width="13" height="13" fill="#21262d"/>
   <rect x="15.0" y="165.0" width="13" height="13" fill="#21262d"/>
@@ -391,6 +390,7 @@
   <rect x="779.0" y="194.9" width="13" height="13" fill="#21262d"/>
   <rect x="779.0" y="209.9" width="13" height="13" fill="#21262d"/>
   <rect x="779.0" y="224.9" width="13" height="13" fill="#21262d"/>
+  <rect x="779.0" y="239.9" width="13" height="13" fill="#21262d"/>
   <text x="0" y="290" fill="#9198a1">34 submissions on 6 active days in the past year</text>
   <text x="676" y="290" fill="#9198a1" font-size="12" text-anchor="end">Less</text>
   <rect x="682" y="280" width="12" height="12" fill="#21262d"/>
