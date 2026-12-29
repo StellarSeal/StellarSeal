@@ -24,7 +24,9 @@ Taught myself Java writing Bukkit plugins and somehow never stopped. These days 
 | **[pterodactyl-mcp](https://github.com/StellarSeal/pterodactyl-mcp)**<br>`TypeScript` | Fork of [pavalso’s MCP server](https://github.com/pavalso/pterodactyl-mcp) letting AI agents manage files, backups, and live consoles in Pterodactyl. |
 | **[Coalesce](https://github.com/StellarSeal/Coalesce)**<br>`TypeScript` | Desktop console for herding Minecraft servers and scheduled jobs across multiple Pterodactyl panels. |
 | **[Capybara](https://github.com/StellarSeal/Capybara)**<br>`Java` | Item-dupe detective for Paper and Folia that scans inventories, vaults, and auction listings. |
-| **[HypeStock](https://github.com/StellarSeal/HypeStock)**<br>`Python` | FPT University project for exploring Vietnamese stocks, technical indicators, and AI forecasts. |
+| **[Ophanim](https://github.com/StellarSeal/Ophanim)**<br>`Java` | Records performance data to help track down lag on Paper, Spigot, and Velocity. |
+| **[C2ME-fabric](https://github.com/StellarSeal/C2ME-fabric)**<br>`Java` | My fork of [C2ME](https://github.com/RelativityMC/C2ME-fabric) for faster chunk generation and loading in the Minecraft 1.20.1 modpacks I play with friends. |
+| **[Silk](https://github.com/StellarSeal/silk)**<br>`Rust` | My fork of [Smooth](https://github.com/fursonek/smooth) that replaces the Windows 11 taskbar, Start menu, quick settings, and Alt+Tab switcher. |
 
 ## What I build with
 
